@@ -28,7 +28,7 @@ public class AggregatorTest {
         assertThat(agr.getSum()).isEqualTo(val * 2);
     }
 
-        @Test
+    @Test
     public void testResetValue() {
         Aggregator agr = new Aggregator();
         double val = 15;
